@@ -1,0 +1,13 @@
+{
+  "name": "pdf-translator",
+  "version": "1.0.0",
+  "description": "Automatización para iniciar Backend y Frontend simultáneamente",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && venv\\Scripts\\python.exe -m uvicorn main:app --reload --port 8000",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
